@@ -1,0 +1,15 @@
+
+# Visual Studio files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
