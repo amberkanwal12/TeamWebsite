@@ -190,3 +190,56 @@ footer p {
         font-size: 27px;
     }
 }
+
+/* Team Profile Cards */
+.team-intro {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.team-member {
+    width: 280px;
+    background: #f7f9fc;
+    padding: 30px 22px;
+    margin: 0;
+    border: 1px solid #dce5ef;
+    border-radius: 14px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(25, 59, 90, 0.12);
+}
+
+.member-avatar {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #dce8f4;
+    color: #193b5a;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.member-role {
+    color: #24558a;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.member-description {
+    color: #64748b;
+    font-size: 14px;
+}
