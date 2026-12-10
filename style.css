@@ -357,3 +357,90 @@ footer p {
 .contact-form button:hover {
     background-color: #193b5a;
 }
+
+/* Dark Mode Toggle Button */
+.theme-toggle {
+    background-color: white;
+    color: #24558a;
+    border: 1px solid #d5e3f3;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s ease;
+}
+
+.theme-toggle:hover {
+    background-color: #e3edf7;
+}
+
+/* Dark Theme */
+body.dark-mode {
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+    background-color: #0f172a;
+}
+
+body.dark-mode section {
+    background-color: #1e293b;
+    color: #e5e7eb;
+}
+
+body.dark-mode h2,
+body.dark-mode .team-member h3,
+body.dark-mode .form-group label {
+    color: #93c5fd;
+}
+
+body.dark-mode p {
+    color: #cbd5e1;
+}
+
+body.dark-mode .team-member,
+body.dark-mode .project-card {
+    background-color: #263449;
+    border-color: #475569;
+}
+
+body.dark-mode .project-card h3 {
+    color: #bfdbfe;
+}
+
+body.dark-mode .project-card p,
+body.dark-mode .projects-intro,
+body.dark-mode .contact-intro {
+    color: #cbd5e1;
+}
+
+body.dark-mode .project-tag {
+    background-color: #334155;
+    color: #bfdbfe;
+}
+
+body.dark-mode .form-group input,
+body.dark-mode .form-group textarea {
+    background-color: #334155;
+    color: white;
+    border-color: #64748b;
+}
+
+body.dark-mode .form-group input::placeholder,
+body.dark-mode .form-group textarea::placeholder {
+    color: #cbd5e1;
+}
+
+body.dark-mode .theme-toggle {
+    background-color: #334155;
+    color: #f8fafc;
+    border-color: #64748b;
+}
+
+body.dark-mode .theme-toggle:hover {
+    background-color: #475569;
+}
