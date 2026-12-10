@@ -1,4 +1,9 @@
 
+/* General Website Styling */
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     margin: 0;
@@ -7,36 +12,22 @@ body {
     color: #333;
 }
 
+/* Header Styling */
 header {
     background-color: #24558a;
     color: white;
     text-align: center;
-    padding: 25px;
+    padding: 30px 20px;
 }
 
-main {
-    text-align: center;
-    padding: 50px 20px;
+header h1 {
+    margin: 0;
+    font-size: 32px;
 }
 
-h2 {
-    color: #24558a;
-}
-
-p {
-    font-size: 17px;
-    line-height: 1.6;
-}
-
-footer {
-    background-color: #24558a;
-    color: white;
-    text-align: center;
-    padding: 12px;
-}
-
+/* Navigation Bar */
 nav {
-    margin-top: 15px;
+    margin-top: 20px;
 }
 
 nav a {
@@ -45,8 +36,90 @@ nav a {
     margin: 0 15px;
     font-size: 18px;
     font-weight: bold;
+    transition: color 0.3s ease;
 }
 
 nav a:hover {
     color: #ffd166;
+}
+
+/* Main Content */
+main {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* About and Team Sections */
+section {
+    background-color: white;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 35px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #24558a;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Team Member Cards */
+.team-member {
+    display: inline-block;
+    background-color: #eef4fb;
+    padding: 20px;
+    margin: 12px;
+    width: 250px;
+    border-radius: 10px;
+    border: 1px solid #d5e3f3;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+.team-member h3 {
+    color: #24558a;
+    margin-top: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #24558a;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 16px;
+    }
+
+    section {
+        margin: 20px 12px;
+        padding: 25px 15px;
+    }
+
+    .team-member {
+        width: 100%;
+        margin: 10px 0;
+    }
 }
